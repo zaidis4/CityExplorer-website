@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Explore Islamabad attractions with City Explorer, a responsive travel guide." name="description"/>
+  <title>
+   Home | City Explorer
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a class="brand" href="index.html">
+    <span class="brand-mark">
+     <span aria-hidden="true">✥</span>
+    </span>
+    City
+    <span>
+     Explorer
+    </span>
+   </a>
+   <button aria-controls="main-nav" aria-expanded="false" class="menu-toggle">
+    <span aria-hidden="true">☰</span>
+    Menu
+   </button>
+   <nav aria-label="Main navigation" id="main-nav">
+    <a aria-current="page" href="index.html">
+     Home
+    </a>
+    <a href="attractions.html">
+     Attractions
+    </a>
+    <a href="favourites.html">
+     Favourites
+     <span class="fav-count">
+      0
+     </span>
+    </a>
+    <a href="about.html">
+     About
+    </a>
+    <a href="contact.html">
+     Contact
+    </a>
+   </nav>
+  </header>
+  <main>
+   <!-- Three-slide homepage banner: images are stored locally in media/. -->
+   <section aria-label="Featured Islamabad destinations" aria-roledescription="carousel" class="hero-slider">
+    <div aria-hidden="false" class="hero-slide active" style="background-image: linear-gradient(90deg, rgba(6,25,39,.88), rgba(6,25,39,.18)), url('media/hero.webp')">
+     <div class="hero-inner">
+      <span class="eyebrow">
+       Explore Islamabad
+      </span>
+      <h1>
+       Discover Islamabad
+      </h1>
+      <p>
+       The green capital of Pakistan, known for scenic landscapes, modern architecture and rich culture.
+      </p>
+      <div class="actions">
+       <a class="btn" href="attractions.html">
+        Explore Attractions
+        <span aria-hidden="true">→</span>
+       </a>
+       <a class="btn outline" href="favourites.html">
+        <span aria-hidden="true">♡</span>
+        My Favourites
+       </a>
+      </div>
+     </div>
+    </div>
+    <div aria-hidden="true" class="hero-slide" inert="" style="background-image: linear-gradient(90deg, rgba(6,25,39,.88), rgba(6,25,39,.18)), url('media/hero-monument.webp')">
+     <div class="hero-inner">
+      <span class="eyebrow">
+       History &amp; Heritage
+      </span>
+      <h2>
+       Pakistan Monument
+      </h2>
+      <p>
+       Explore a remarkable national landmark at Shakarparian.
+      </p>
+      <div class="actions">
+       <a class="btn" href="attractions.html">
+        Explore Attractions
+        <span aria-hidden="true">→</span>
+       </a>
+      </div>
+     </div>
+    </div>
+    <div aria-hidden="true" class="hero-slide" inert="" style="background-image: linear-gradient(90deg, rgba(6,25,39,.88), rgba(6,25,39,.18)), url('media/hero-rawal.webp')">
+     <div class="hero-inner">
+      <span class="eyebrow">
+       Nature &amp; Relaxation
+      </span>
+      <h2>
+       Rawal Lake
+      </h2>
+      <p>
+       Discover peaceful lakeside scenery and outdoor activities.
+      </p>
+      <div class="actions">
+       <a class="btn" href="attractions.html">
+        Explore Attractions
+        <span aria-hidden="true">→</span>
+       </a>
+      </div>
+     </div>
+    </div>
+    <button aria-label="Previous slide" class="slide-arrow previous-slide" type="button">
+     <span aria-hidden="true">‹</span>
+    </button>
+    <button aria-label="Next slide" class="slide-arrow next-slide" type="button">
+     <span aria-hidden="true">›</span>
+    </button>
+    <div aria-label="Choose a slide" class="slide-dots">
+     <button aria-current="true" aria-label="Show slide 1" class="slide-dot active" type="button">
+     </button>
+     <button aria-label="Show slide 2" class="slide-dot" type="button">
+     </button>
+     <button aria-label="Show slide 3" class="slide-dot" type="button">
+     </button>
+    </div>
+   </section>
+   <section aria-label="Explore by interest" class="highlights">
+    <div class="highlight">
+     <span aria-hidden="true">
+      <span aria-hidden="true">♠</span>
+     </span>
+     <div>
+      <strong>
+       Natural Beauty
+      </strong>
+      <small>
+       Hills, lakes and scenic views
+      </small>
+     </div>
+    </div>
+    <div class="highlight">
+     <span aria-hidden="true">
+      <span aria-hidden="true">▥</span>
+     </span>
+     <div>
+      <strong>
+       Iconic Landmarks
+      </strong>
+      <small>
+       Famous places and monuments
+      </small>
+     </div>
+    </div>
+    <div class="highlight">
+     <span aria-hidden="true">
+      <span aria-hidden="true">▥</span>
+     </span>
+     <div>
+      <strong>
+       Rich Culture
+      </strong>
+      <small>
+       Museums, heritage and art
+      </small>
+     </div>
+    </div>
+    <div class="highlight">
+     <span aria-hidden="true">
+      <span aria-hidden="true">☀</span>
+     </span>
+     <div>
+      <strong>
+       Leisure &amp; Recreation
+      </strong>
+      <small>
+       Parks and family activities
+      </small>
+     </div>
+    </div>
+   </section>
+   <section aria-labelledby="scenic-title" class="scenic-attractions">
+    <div class="container scenic-content">
+     <div class="scenic-heading">
+      <span aria-hidden="true" class="mountain-mark">
+       <span aria-hidden="true">♠</span>
+      </span>
+      <h2 id="scenic-title">
+       Top Attractions in
+       <span>
+        Islamabad
+       </span>
+      </h2>
+      <p class="section-intro">
+       Discover Islamabad’s iconic landmarks, rich culture and peaceful natural escapes.
+      </p>
+     </div>
+     <div class="cards" id="featured">
+      <article class="card" data-category="Landmark" data-id="faisal">
+       <div class="card-art">
+        <img alt="Faisal Mosque, a visitor attraction in Islamabad" decoding="async" height="506" loading="lazy" src="media/faisal.webp" width="506"/>
+        <button aria-label="Add Faisal Mosque to favourites" aria-pressed="false" class="fav-btn" type="button">
+         <span aria-hidden="true">♡</span>
+        </button>
+       </div>
+       <div class="card-body">
+        <span class="tag">
+         Landmark
+        </span>
+        <h3>
+         Faisal Mosque
+        </h3>
+        <p class="card-description">
+         An iconic mosque framed by the Margalla Hills.
+        </p>
+        <p class="card-location">
+         <span aria-hidden="true">⌖</span>
+         E-8, Islamabad
+        </p>
+       </div>
+       <div aria-label="Details for Faisal Mosque" class="card-actions">
+        <a class="card-action detail-btn" href="attractions/faisal.html"  aria-label="View Details - Faisal Mosque">
+         View Details
+         <span aria-hidden="true">→</span>
+        </a>
+       </div>
+      </article>
+      <article class="card" data-category="Heritage" data-id="monument">
+       <div class="card-art">
+        <img alt="Pakistan Monument, a visitor attraction in Islamabad" decoding="async" height="506" loading="lazy" src="media/monument.webp" width="506"/>
+        <button aria-label="Add Pakistan Monument to favourites" aria-pressed="false" class="fav-btn" type="button">
+         <span aria-hidden="true">♡</span>
+        </button>
+       </div>
+       <div class="card-body">
+        <span class="tag">
+         Heritage
+        </span>
+        <h3>
+         Pakistan Monument
+        </h3>
+        <p class="card-description">
+         A national monument celebrating Pakistan’s unity.
+        </p>
+        <p class="card-location">
+         <span aria-hidden="true">⌖</span>
+         Shakarparian, Islamabad
+        </p>
+       </div>
+       <div aria-label="Details for Pakistan Monument" class="card-actions">
+        <a class="card-action detail-btn" href="attractions/monument.html"  aria-label="View Details - Pakistan Monument">
+         View Details
+         <span aria-hidden="true">→</span>
+        </a>
+       </div>
+      </article>
+      <article class="card" data-category="Nature" data-id="daman">
+       <div class="card-art">
+        <img alt="Daman-e-Koh, a visitor attraction in Islamabad" decoding="async" height="506" loading="lazy" src="media/daman.webp" width="506"/>
+        <button aria-label="Add Daman-e-Koh to favourites" aria-pressed="false" class="fav-btn" type="button">
+         <span aria-hidden="true">♡</span>
+        </button>
+       </div>
+       <div class="card-body">
+        <span class="tag">
+         Nature
+        </span>
+        <h3>
+         Daman-e-Koh
+        </h3>
+        <p class="card-description">
+         A popular viewpoint overlooking Islamabad.
+        </p>
+        <p class="card-location">
+         <span aria-hidden="true">⌖</span>
+         Margalla Hills, Islamabad
+        </p>
+       </div>
+       <div aria-label="Details for Daman-e-Koh" class="card-actions">
+        <a class="card-action detail-btn" href="attractions/daman.html" aria-label="View Details - Daman-e-Koh">
+         View Details
+         <span aria-hidden="true">→</span>
+        </a>
+       </div>
+      </article>
+      <article class="card" data-category="Nature" data-id="rawal">
+       <div class="card-art">
+        <img alt="Rawal Lake, a visitor attraction in Islamabad" decoding="async" height="506" loading="lazy" src="media/rawal.webp" width="506"/>
+        <button aria-label="Add Rawal Lake to favourites" aria-pressed="false" class="fav-btn" type="button">
+         <span aria-hidden="true">♡</span>
+        </button>
+       </div>
+       <div class="card-body">
+        <span class="tag">
+         Nature
+        </span>
+        <h3>
+         Rawal Lake
+        </h3>
+        <p class="card-description">
+         A scenic lake and popular recreation area.
+        </p>
+        <p class="card-location">
+         <span aria-hidden="true">⌖</span>
+         Lake View Park, Islamabad
+        </p>
+       </div>
+       <div aria-label="Details for Rawal Lake" class="card-actions">
+        <a class="card-action detail-btn" href="attractions/rawal.html" aria-label="View Details - Rawal Lake">
+         View Details
+         <span aria-hidden="true">→</span>
+        </a>
+       </div>
+      </article>
+      <article class="card" data-category="Culture" data-id="lok">
+       <div class="card-art">
+        <img alt="Lok Virsa Museum, a visitor attraction in Islamabad" decoding="async" height="506" loading="lazy" src="media/lok.webp" width="506"/>
+        <button aria-label="Add Lok Virsa Museum to favourites" aria-pressed="false" class="fav-btn" type="button">
+         <span aria-hidden="true">♡</span>
+        </button>
+       </div>
+       <div class="card-body">
+        <span class="tag">
+         Culture
+        </span>
+        <h3>
+         Lok Virsa Museum
+        </h3>
+        <p class="card-description">
+         Explore Pakistan’s traditional crafts and heritage.
+        </p>
+        <p class="card-location">
+         <span aria-hidden="true">⌖</span>
+         Shakarparian, Islamabad
+        </p>
+       </div>
+       <div aria-label="Details for Lok Virsa Museum" class="card-actions">
+        <a class="card-action detail-btn" href="attractions/lok.html" aria-label="View Details - Lok Virsa Museum">
+         View Details
+         <span aria-hidden="true">→</span>
+        </a>
+       </div>
+      </article>
+      <article class="card" data-category="Nature" data-id="trail">
+       <div class="card-art">
+        <img alt="Margalla Hills, a visitor attraction in Islamabad" decoding="async" height="506" loading="lazy" src="media/trail.webp" width="506"/>
+        <button aria-label="Add Margalla Hills to favourites" aria-pressed="false" class="fav-btn" type="button">
+         <span aria-hidden="true">♡</span>
+        </button>
+       </div>
+       <div class="card-body">
+        <span class="tag">
+         Nature
+        </span>
+        <h3>
+         Margalla Hills
+        </h3>
+        <p class="card-description">
+         Green hiking trails and sweeping city views.
+        </p>
+        <p class="card-location">
+         <span aria-hidden="true">⌖</span>
+         Margalla Hills National Park, Islamabad
+        </p>
+       </div>
+       <div aria-label="Details for Margalla Hills" class="card-actions">
+        <a class="card-action detail-btn" href="attractions/trail.html" aria-label="View Details - Margalla Hills">
+         View Details
+         <span aria-hidden="true">→</span>
+        </a>
+       </div>
+      </article>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <p>
+    © 2026 City Explorer · Discover Cities. Explore Places. Create Memories.
+   </p>
+  </footer>
+   <script src="js/script.js"></script>
+ </body>
+</html>
