@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Explore Islamabad attractions with City Explorer, a responsive travel guide." name="description"/>
+  <title>
+   Contact | City Explorer
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a class="brand" href="index.html">
+    <span class="brand-mark">
+     <span aria-hidden="true">✥</span>
+    </span>
+    City
+    <span>
+     Explorer
+    </span>
+   </a>
+   <button aria-controls="main-nav" aria-expanded="false" class="menu-toggle">
+    <span aria-hidden="true">☰</span>
+    Menu
+   </button>
+   <nav aria-label="Main navigation" id="main-nav">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="attractions.html">
+     Attractions
+    </a>
+    <a href="favourites.html">
+     Favourites
+     <span class="fav-count">
+      0
+     </span>
+    </a>
+    <a href="about.html">
+     About
+    </a>
+    <a aria-current="page" href="contact.html">
+     Contact
+    </a>
+   </nav>
+  </header>
+  <main>
+   <section class="container prose">
+    <h1>
+     Contact City Explorer
+    </h1>
+    <p>
+     Send us a message using this demonstration form. No message is transmitted or stored on a server.
+    </p>
+    <form id="contact-form" novalidate="">
+     <label for="name">
+      Name
+     </label>
+     <input id="name" minlength="2" name="name" required=""/>
+     <label for="email">
+      Email
+     </label>
+     <input id="email" name="email" required="" type="email"/>
+     <label for="message">
+      Message
+     </label>
+     <textarea id="message" minlength="10" name="message" required="" rows="5"></textarea>
+     <button class="btn" type="submit">
+      Validate message
+     </button>
+     <p aria-live="polite" id="form-status" role="status">
+     </p>
+    </form>
+   </section>
+  </main>
+  <footer>
+   <p>
+    © 2026 City Explorer · Discover Cities. Explore Places. Create Memories.
+   </p>
+  </footer>
+   <script src="js/script.js"></script>
+ </body>
+</html>
